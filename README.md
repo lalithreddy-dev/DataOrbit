@@ -1,4 +1,6 @@
 # DataOrbit
+
+**[Open DataOrbit — Live Demo](https://dataorbit-qaty.onrender.com/)**
 **Turn Your Data Into Better Business Decisions.**
 
 DataOrbit is a free retail analytics application. It turns sales lines into a dashboard, checks profitability and shows how assumptions change the result. Run it locally for private data. No accounts, paid keys or external analytics services are needed.
@@ -16,7 +18,7 @@ npm.cmd run build
 .\.venv\Scripts\python.exe -m uvicorn api.main:app --host 127.0.0.1 --port 8021 --no-access-log
 ```
 
-Open [DataOrbit](http://127.0.0.1:8021). On later starts only the last command is needed. Stop with Ctrl+C. If the Python launcher is unavailable, substitute the full path to a working Python 3.12 interpreter. On macOS or Linux use `python3.12`, `.venv/bin/python` and `npm` respectively. The ZIP also includes the production dist folder, so you may skip both npm commands unless changing the UI. For live editing start Uvicorn on port 8000 and run `npm run dev` in a second shell.
+After starting the local server, open `http://127.0.0.1:8021` on that computer. On later starts only the last command is needed. Stop with Ctrl+C. If the Python launcher is unavailable, substitute the full path to a working Python 3.12 interpreter. On macOS or Linux use `python3.12`, `.venv/bin/python` and `npm` respectively. The ZIP also includes the production dist folder, so you may skip both npm commands unless changing the UI. For live editing start Uvicorn on port 8000 and run `npm run dev` in a second shell.
 
 ## Navigation
 Open **Menu** to the left of the DataOrbit logo on the homepage or in the workspace. The navigation slides in from the left and includes Home, every tool, and the site sections. The top bar stays visible while you scroll. With no active dataset, opening a tool that needs data starts the synthetic demo. Select a link, click outside the panel, or press Escape to close it.
